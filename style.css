@@ -1,0 +1,84 @@
+/* ЛР №4 — стилі сторінки з ЛР №1 */
+
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 16px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #1d1d1d;
+    background-color: #ffffff;
+}
+
+h1 {
+    font-size: 28px;
+    line-height: 1.25;
+}
+
+/* Елементи, на які можна клікнути (завдання 1) */
+.clickable {
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.clickable:hover {
+    outline: 1px dashed #888888;
+}
+
+/* Фото та кнопки (завдання 2) */
+figure {
+    margin: 16px 0;
+}
+
+#photo {
+    display: block;
+    max-width: 100%;
+    height: auto;          /* пропорції зберігаються при зміні ширини */
+    transition: width 0.2s;
+}
+
+.photo-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.photo-controls button {
+    padding: 6px 14px;
+    font-size: 16px;
+    border: 1px solid #8a8a8a;
+    border-radius: 4px;
+    background-color: #f3f3f3;
+    cursor: pointer;
+}
+
+.photo-controls button:hover:enabled {
+    background-color: #e2e2e2;
+}
+
+.photo-controls button:disabled {
+    color: #9a9a9a;
+    cursor: not-allowed;
+}
+
+.photo-status {
+    font-size: 14px;
+    color: #555555;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #555555;
+}
+
+footer {
+    margin-top: 24px;
+    border-top: 1px solid #dddddd;
+    font-size: 14px;
+    color: #555555;
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="HTML5, JavaScript, DOM, getElementById, querySelector, лабораторна робота, Основи FE-технологій, Рудь Станіслав, ІП-44">
+  <meta name="description" content="Лабораторна робота №4 з курсу «Основи FE-технологій»: доступ до об'єктів DOM і зміна сторінки засобами JavaScript. Рудь Станіслав Сергійович, ІП-44.">
+  <meta name="author" content="Рудь Станіслав Сергійович">
+  <title>Рудь С.С., ІП-44, ЛР №4, варіант 122</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Лабораторна робота №4 — «Доступ до об'єктів і сценаріїв. Доступ до властивостей і методів об'єктів»</h1>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>Рудь Станіслав Сергійович</h2>
+      <p id="element-3" class="clickable" title="Клікніть, щоб змінити кольори (getElementById)">Народився 17 вересня 2007 року в місті Первомайськ Миколаївської області.</p>
+      <p class="clickable" title="Клікніть, щоб змінити кольори (querySelector)">
+        Закінчив Первомайський ліцей «Лідер».
+        Зараз навчаюсь у Національному технічному університеті України
+        «Київський політехнічний інститут імені Ігоря Сікорського»
+        на факультеті інформатики та обчислювальної техніки, група ІП-44.
+      </p>
+    </section>
+
+    <section>
+      <h3>Мої хобі</h3>
+      <ul>
+        <li>Тренування у спортзалі</li>
+        <li>Програмування та веброзробка</li>
+        <li>Комп'ютерні ігри</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Улюблені фільми</h3>
+      <ol>
+        <li>«Легенда» (2015)</li>
+        <li>«Інтерстеллар» (2014)</li>
+        <li>«Темний лицар» (2008)</li>
+      </ol>
+    </section>
+
+    <section>
+      <h3>Найулюбленіше місто — Київ</h3>
+      <p>
+        Київ — столиця України та одне з найдавніших міст Східної Європи, якому понад
+        півтори тисячі років. Мені найбільше подобаються золоті бані Києво-Печерської
+        лаври та Михайлівського собору, Хрещатик і Майдан Незалежності, вечірні
+        прогулянки набережною Дніпра та краєвиди з Володимирської гірки. Тут я
+        навчаюсь, і місто щодня відкривається для мене з нового боку.
+      </p>
+      <figure id="city-photo">
+        <a id="photo-link" href="https://kyivcity.gov.ua/" target="_blank" rel="noopener">
+          <img id="photo" src="images/kyiv.jpg" alt="Майдан Незалежності у Києві вночі" width="640" height="427">
+        </a>
+        <div class="photo-controls">
+          <button type="button" id="btn-add">Додати</button>
+          <button type="button" id="btn-zoom-in">Збільшити</button>
+          <button type="button" id="btn-zoom-out">Зменшити</button>
+          <button type="button" id="btn-remove">Видалити</button>
+          <span id="photo-status" class="photo-status" aria-live="polite"></span>
+        </div>
+        <figcaption>
+          Майдан Незалежності, Київ. Натисніть на фото, щоб перейти на офіційний сайт міста.
+          Фото: Maksym Kozlenko, <a href="https://commons.wikimedia.org/wiki/File:2017-05-22_Maidan_Nezalezhnosti_at_night_3.jpg">Wikimedia Commons</a>, CC BY-SA 4.0.
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>Варіант 122: (122 mod 10) + 1 = 3 — кольори змінюються при кліку на 3-й елемент сторінки
+      (абзац про дату народження, <code>getElementById</code>) і на наступний, 4-й елемент
+      (абзац про освіту, <code>querySelector</code>). Повторний клік міняє кольори.</p>
+    <p>&copy; 2026 Рудь Станіслав, ІП-44. Курс «Основи FE-технологій», КПІ ім. Ігоря Сікорського.</p>
+  </footer>
+</body>
+</html>
