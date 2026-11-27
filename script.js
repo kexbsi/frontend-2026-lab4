@@ -63,8 +63,12 @@ function maxWidth() {
     return figure.clientWidth;          // не ширше за доступне місце
 }
 
+/* Ширина, яку ми задали (style.width), а якщо ще не задавали — фактична.
+   Не беремо лише getBoundingClientRect(): під час анімації transition він
+   повертає проміжне значення, і швидкі натискання рахувалися б неправильно. */
 function currentWidth(photo) {
-    return photo.getBoundingClientRect().width;
+    const target = parseFloat(photo.style.width);
+    return Number.isNaN(target) ? photo.getBoundingClientRect().width : target;
 }
 
 function setWidth(photo, width) {
